@@ -62,5 +62,6 @@ export const portfolioData = {
   achievements: [
     "Designed the Official 15th Anniversary logo for BDCOE, Sevagram.",
     "Digital Arts Coordinator (Design Head) for E-Cell, NSS, Media Council Gymkhana, Sports Club-BDCOE Sewagram."
-  ]
+  ],
+  profileImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=800&q=80" // Placeholder, user should replace with their photo
 };
